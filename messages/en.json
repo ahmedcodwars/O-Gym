@@ -1,0 +1,154 @@
+{
+    "logo": {
+        "o": "O",
+        "gym": "Gym"
+    },
+    "nav": {
+        "home": "Home",
+        "pricing": "Pricing",
+        "trainers": "Trainers",
+        "contact": "Contact"
+    },
+    "hero": {
+        "title": "Transform Your Body",
+        "subtitle": "Unleash Your Potential",
+        "description": "Join the ultimate fitness experience. State-of-the-art equipment, expert trainers, and a community that motivates you to achieve your goals.",
+        "cta": {
+            "join": "Join Now",
+            "whatsapp": "Chat on WhatsApp"
+        }
+    },
+    "features": {
+        "title": "Why Choose Us",
+        "subtitle": "Everything you need to achieve your fitness goals",
+        "items": {
+            "equipment": {
+                "title": "Modern Equipment",
+                "description": "State-of-the-art machines and free weights for every workout style"
+            },
+            "trainers": {
+                "title": "Expert Trainers",
+                "description": "Certified professionals dedicated to your success"
+            },
+            "classes": {
+                "title": "Group Classes",
+                "description": "Train smart and progress with confidence… no matter your level, we have the training that pushes you forward and brings you closer to your goal."
+            },
+            "hours": {
+                "title": "24/7 Access",
+                "description": "Train on your schedule with round-the-clock access"
+            },
+            "nutrition": {
+                "title": "Nutrition Plans",
+                "description": "Personalized meal plans to complement your training"
+            },
+            "community": {
+                "title": "Supportive Community",
+                "description": "Join a family of fitness enthusiasts who lift each other up"
+            }
+        }
+    },
+    "pricing": {
+        "title": "Membership Plans",
+        "subtitle": "Choose the plan that fits your lifestyle",
+        "monthly": "Monthly",
+        "quarterly": "Quarterly",
+        "annually": "Annually",
+        "perMonth": "/month",
+        "popular": "Most Popular",
+        "includes": "What's Included",
+        "cta": "Get Started",
+        "viewAll": "View All Plans",
+        "plans": {
+            "basic": {
+                "name": "Basic",
+                "price": "29",
+                "features": [
+                    "Access to gym equipment",
+                    "Locker room access",
+                    "Free WiFi",
+                    "Basic fitness assessment"
+                ]
+            },
+            "pro": {
+                "name": "Pro",
+                "price": "59",
+                "features": [
+                    "All Basic features",
+                    "Unlimited group classes",
+                    "Personal training session (1/month)",
+                    "Nutrition consultation",
+                    "Sauna & steam room"
+                ]
+            },
+            "elite": {
+                "name": "Elite",
+                "price": "99",
+                "features": [
+                    "All Pro features",
+                    "Unlimited personal training",
+                    "Premium locker",
+                    "Guest passes (2/month)",
+                    "Priority class booking",
+                    "Exclusive member events"
+                ]
+            }
+        }
+    },
+    "trainers": {
+        "title": "Meet Our Trainers",
+        "subtitle": "Expert coaches dedicated to your success",
+        "viewAll": "Meet All Trainers",
+        "experience": "years experience",
+        "specialties": "Specialties",
+        "bookSession": "Book Session"
+    },
+    "testimonials": {
+        "title": "Success Stories",
+        "subtitle": "Hear from our amazing members"
+    },
+    "cta": {
+        "title": "Ready to Start Your Journey?",
+        "subtitle": "Join thousands of members who have transformed their lives",
+        "button": "Start Today"
+    },
+    "contact": {
+        "title": "Get In Touch",
+        "subtitle": "We'd love to hear from you",
+        "form": {
+            "name": "Your Name",
+            "email": "Email Address",
+            "phone": "Phone Number",
+            "message": "Your Message",
+            "submit": "Send Message",
+            "success": "Message sent successfully!",
+            "error": "Something went wrong. Please try again."
+        },
+        "info": {
+            "address": "123 Fitness Street, Gym City, GC 12345",
+            "phone": "+1 (555) 123-4567",
+            "email": "info@ogym.com",
+            "hours": "Open 24/7"
+        },
+        "whatsapp": {
+            "title": "Prefer WhatsApp?",
+            "description": "Chat with us directly for quick responses",
+            "button": "Open WhatsApp"
+        }
+    },
+    "footer": {
+        "description": "Your premier fitness destination. Transform your body, mind, and life with us.",
+        "quickLinks": "Quick Links",
+        "contactUs": "Contact Us",
+        "followUs": "Follow Us",
+        "rights": "All rights reserved."
+    },
+    "theme": {
+        "light": "Light",
+        "dark": "Dark"
+    },
+    "language": {
+        "en": "English",
+        "ar": "العربية"
+    }
+}

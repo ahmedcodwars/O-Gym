@@ -24,10 +24,10 @@ export function TrainersPreview() {
           <p className="text-zinc-400 leading-relaxed">{t("subtitle")}</p>
         </div>
 
-        <div className="w-[350px] p-5 mx-auto">
+        <div className="w-[350px] p-5 mx-auto ">
           {previewTrainers.map((trainer, index) => (
             <MotionWrapper key={trainer.id} delay={index * 0.1}>
-              <Card className="overflow-hidden h-full border-[#bf00ff] border-2">
+              <Card className="overflow-hidden h-full border-[#bf00ff] border-2 hover:scale-1.1 transition-all duration-300">
                 {/* Image Placeholder */}
                 <div className="h-64 bg-linear-to-br from-zinc-700 to-zinc-800 flex items-center justify-center">
                   <img
